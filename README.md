@@ -8,4 +8,3 @@
   npm run dev
 # Как запустить проект 
 npm start
-![poisk](maxresdefault.jpg)
